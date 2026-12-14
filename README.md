@@ -52,5 +52,4 @@ Milk adulteration is a widespread health concern at household and local dairy co
 ## 👨‍💻 Author
 **Gautam**  
 B.Tech CSE (AI & ML) – Hindustan College of Science and Technology (HCST), Mathura
-Milk-adulteration-detector-device-
-ESP32-C3 based Smart Milk Adulteration Detector using pH, TDS conductivity, TCS34725 color, and TSW-30 turbidity sensors with OLED display.
+
